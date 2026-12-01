@@ -463,6 +463,7 @@
       color: var(--accent-link);
       text-decoration: none;
       font-weight: 500;
+      word-break: break-word;
     }
 
     .policy-card a:hover {
@@ -669,7 +670,7 @@
 
         <h1 class="hero-title" id="policy-hero-heading">Privacy Policy</h1>
         <p class="hero-lead">
-          This Privacy Policy explains how <strong>Vastu Compass</strong> (the “App”) handles information when you use the application. Vastu Compass is designed as a privacy-conscious utility and orientation application. While core compass features operate locally on your device, the App uses <strong>Google Analytics (Google Analytics for Firebase)</strong> to understand aggregated app usage and improve stability and user experience. We do not collect, sell, or share personally identifiable information (PII).
+          This Privacy Policy explains how <strong>Vastu Compass</strong> (the “App”) handles information when you use the application. Vastu Compass does not require account registration and does not collect personally identifiable information. All compass and orientation sensor readings are processed locally on your device, while anonymous usage analytics and crash diagnostics are collected through Google Analytics for Firebase, Firebase Crashlytics, and Amplitude Analytics to improve app reliability and user experience.
         </p>
 
         <!-- Privacy Summary Card -->
@@ -693,7 +694,7 @@
               </div>
               <div>
                 <div class="pill-title">No Personal Info</div>
-                <div class="pill-subtitle">No name, email, or phone</div>
+                <div class="pill-subtitle">No accounts, name, or email</div>
               </div>
             </div>
 
@@ -706,8 +707,8 @@
                 </svg>
               </div>
               <div>
-                <div class="pill-title">Google Analytics</div>
-                <div class="pill-subtitle">Aggregated usage metrics</div>
+                <div class="pill-title">Analytics & Diagnostics</div>
+                <div class="pill-subtitle">Firebase, Crashlytics & Amplitude</div>
               </div>
             </div>
 
@@ -721,7 +722,7 @@
               </div>
               <div>
                 <div class="pill-title">No GPS</div>
-                <div class="pill-subtitle">Uses local sensors only</div>
+                <div class="pill-subtitle">Local compass sensors only</div>
               </div>
             </div>
 
@@ -733,7 +734,7 @@
                 </svg>
               </div>
               <div>
-                <div class="pill-title">No Advertising</div>
+                <div class="pill-title">No Third-Party Ads</div>
                 <div class="pill-subtitle">No ad networks or ad IDs</div>
               </div>
             </div>
@@ -766,13 +767,13 @@
         <div class="mobile-toc-content" id="mobile-toc-list">
           <ul class="toc-list">
             <li><a href="#section-1" class="toc-link">1. Information We Collect</a></li>
-            <li><a href="#section-2" class="toc-link">2. App Operation & Network Access</a></li>
-            <li><a href="#section-3" class="toc-link">3. Device Sensors</a></li>
-            <li><a href="#section-4" class="toc-link">4. Location Information</a></li>
-            <li><a href="#section-5" class="toc-link">5. Permissions</a></li>
-            <li><a href="#section-6" class="toc-link">6. Local Preferences</a></li>
-            <li><a href="#section-7" class="toc-link">7. Audio</a></li>
-            <li><a href="#section-8" class="toc-link">8. Analytics & Third-Party Services</a></li>
+            <li><a href="#section-2" class="toc-link">2. Analytics & Crash Diagnostics</a></li>
+            <li><a href="#section-3" class="toc-link">3. How We Use Information</a></li>
+            <li><a href="#section-4" class="toc-link">4. Device Sensors</a></li>
+            <li><a href="#section-5" class="toc-link">5. Location Information</a></li>
+            <li><a href="#section-6" class="toc-link">6. Permissions</a></li>
+            <li><a href="#section-7" class="toc-link">7. Local Preferences</a></li>
+            <li><a href="#section-8" class="toc-link">8. Audio</a></li>
             <li><a href="#section-9" class="toc-link">9. Data Sharing and Sale</a></li>
             <li><a href="#section-10" class="toc-link">10. Data Retention</a></li>
             <li><a href="#section-11" class="toc-link">11. Children's Privacy</a></li>
@@ -788,13 +789,13 @@
         <h3>Contents</h3>
         <ul class="toc-list" id="desktop-toc">
           <li><a href="#section-1" class="toc-link">1. Information We Collect</a></li>
-          <li><a href="#section-2" class="toc-link">2. App Operation & Network Access</a></li>
-          <li><a href="#section-3" class="toc-link">3. Device Sensors</a></li>
-          <li><a href="#section-4" class="toc-link">4. Location Information</a></li>
-          <li><a href="#section-5" class="toc-link">5. Permissions</a></li>
-          <li><a href="#section-6" class="toc-link">6. Local Preferences</a></li>
-          <li><a href="#section-7" class="toc-link">7. Audio</a></li>
-          <li><a href="#section-8" class="toc-link">8. Analytics & Third-Party Services</a></li>
+          <li><a href="#section-2" class="toc-link">2. Analytics & Crash Diagnostics</a></li>
+          <li><a href="#section-3" class="toc-link">3. How We Use Information</a></li>
+          <li><a href="#section-4" class="toc-link">4. Device Sensors</a></li>
+          <li><a href="#section-5" class="toc-link">5. Location Information</a></li>
+          <li><a href="#section-6" class="toc-link">6. Permissions</a></li>
+          <li><a href="#section-7" class="toc-link">7. Local Preferences</a></li>
+          <li><a href="#section-8" class="toc-link">8. Audio</a></li>
           <li><a href="#section-9" class="toc-link">9. Data Sharing and Sale</a></li>
           <li><a href="#section-10" class="toc-link">10. Data Retention</a></li>
           <li><a href="#section-11" class="toc-link">11. Children's Privacy</a></li>
@@ -810,127 +811,106 @@
         <article class="policy-card" id="section-1">
           <span class="section-num">Section 01</span>
           <h2>1. Information We Collect</h2>
-          <p><strong>Personal Information:</strong> We do not collect any directly identifiable personal information. Vastu Compass does not ask for, collect, store, or transmit:</p>
-          <ul>
-            <li>Your name</li>
-            <li>Email address</li>
-            <li>Phone number</li>
-            <li>Physical address</li>
-            <li>Precise GPS coordinates</li>
-            <li>IMEI or hardware serial numbers</li>
-            <li>User-generated files, photos, or contacts</li>
-          </ul>
-          <p><strong>Usage & Diagnostic Analytics:</strong> To help us understand how users interact with the App and improve its performance, we use <strong>Google Analytics (Google Analytics for Firebase)</strong>. Through this service, the App may automatically collect pseudonymous usage and technical information, such as:</p>
-          <ul>
-            <li>App events and feature interactions (e.g., screen views, session duration, Vastu mode selections)</li>
-            <li>Basic device and technical details (e.g., Android OS version, device model, screen resolution, app version, and general language/country settings)</li>
-            <li>Anonymous App Instance IDs generated by Firebase to distinguish app sessions</li>
-            <li>Approximate region/country derived from IP address (IP addresses are anonymized/processed by Google and are not stored or accessible to us in raw form)</li>
-          </ul>
-          <div class="policy-callout blue">
-            This analytics information is aggregated and used solely to improve app functionality, reliability, and user experience. It cannot be used by us to personally identify you.
-          </div>
+          <p>Vastu Compass does not require account registration and does not collect personally identifiable information such as your name, email address, phone number, contacts, photos, microphone audio, or precise GPS location.</p>
+          <p>All compass and orientation sensor readings are processed locally on your device and are never transmitted to our servers.</p>
         </article>
 
         <!-- Section 2 -->
         <article class="policy-card" id="section-2">
           <span class="section-num">Section 02</span>
-          <h2>2. App Operation & Network Access</h2>
-          <p>All compass readings, Vastu directional calculations, and orientation features operate locally on your device without requiring an active internet connection.</p>
-          <p>However, the App uses standard Android internet permissions (<code class="code-tag">INTERNET</code> and <code class="code-tag">ACCESS_NETWORK_STATE</code>) solely to transmit aggregated usage analytics data to Google Analytics servers when a network connection is available.</p>
+          <h2>2. Analytics & Crash Diagnostics</h2>
+          <p>To understand how features are used and improve app reliability, Vastu Compass collects anonymous usage events (such as app launches, screen views, onboarding completion, privacy policy clicks, and selected Vastu categories/subcategories), basic device/OS metadata, approximate location (country/region inferred from IP address), app instance identifiers, and crash diagnostics through the following service providers:</p>
+          <ul>
+            <li><strong>Google Analytics for Firebase &amp; Firebase Crashlytics (Google LLC):</strong> Used for anonymous usage analytics and crash reporting. Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+            <li><strong>Amplitude Analytics (Amplitude, Inc., US Region):</strong> Used for anonymous product usage analytics. Privacy Policy: <a href="https://amplitude.com/privacy" target="_blank" rel="noopener noreferrer">https://amplitude.com/privacy</a></li>
+          </ul>
+          <div class="policy-callout blue">
+            Analytics and diagnostic data are used strictly in aggregated and pseudonymous form to evaluate feature usage and resolve crashes. They cannot be used by us to personally identify you.
+          </div>
         </article>
 
         <!-- Section 3 -->
         <article class="policy-card" id="section-3">
           <span class="section-num">Section 03</span>
-          <h2>3. Device Sensors</h2>
+          <h2>3. How We Use Information</h2>
+          <p>Collected analytics and diagnostic data is used solely to improve app functionality, usability, and stability. We do not display third-party ads, and we do not sell or rent user data.</p>
+        </article>
+
+        <!-- Section 4 -->
+        <article class="policy-card" id="section-4">
+          <span class="section-num">Section 04</span>
+          <h2>4. Device Sensors</h2>
           <p>To provide compass and orientation functionality, Vastu Compass uses sensors available on your device, including:</p>
           <ul>
             <li><strong>Magnetic Field Sensor (Magnetometer)</strong> — used to determine the device's magnetic heading.</li>
             <li><strong>Accelerometer</strong> — used for device motion and orientation information.</li>
             <li><strong>Gyroscope / Rotation Vector Sensor</strong> — used for orientation and tilt compensation.</li>
           </ul>
-          <p>Sensor readings are processed strictly in real time in your device's local memory while the App is running.</p>
-          <p>Sensor data is never recorded, stored permanently, uploaded to analytics, or transmitted to us or any third party.</p>
-        </article>
-
-        <!-- Section 4 -->
-        <article class="policy-card" id="section-4">
-          <span class="section-num">Section 04</span>
-          <h2>4. Location Information</h2>
-          <p>Vastu Compass does not request or use Android location permissions, including:</p>
-          <ul>
-            <li><code class="code-tag">ACCESS_FINE_LOCATION</code></li>
-            <li><code class="code-tag">ACCESS_COARSE_LOCATION</code></li>
-          </ul>
-          <p>The compass direction displayed by the App is calculated using your device's local magnetic and motion sensors and does not require your physical GPS location. Note that Google Analytics may infer coarse geographical region (such as country or city) during standard network connections, without accessing device GPS hardware.</p>
+          <p>All compass and orientation sensor readings are processed locally on your device in real time while the App is running and are never recorded, stored permanently, or transmitted to our servers or third parties.</p>
         </article>
 
         <!-- Section 5 -->
         <article class="policy-card" id="section-5">
           <span class="section-num">Section 05</span>
-          <h2>5. Permissions</h2>
-          <p>The App requests only the permissions strictly required for core functionality and basic analytics:</p>
+          <h2>5. Location Information</h2>
+          <p>Vastu Compass does not request or use Android precise or coarse GPS location permissions, including:</p>
           <ul>
-            <li><strong>Vibration (<code class="code-tag">android.permission.VIBRATE</code>):</strong> Used to provide subtle haptic feedback when the device aligns with key Vastu directions or during UI interactions. Vibration occurs locally on your device and collects no data.</li>
-            <li><strong>Network Access (<code class="code-tag">android.permission.INTERNET</code> & <code class="code-tag">ACCESS_NETWORK_STATE</code>):</strong> Used exclusively by Google Analytics to transmit pseudonymous app usage events and performance diagnostics.</li>
+            <li><code class="code-tag">ACCESS_FINE_LOCATION</code></li>
+            <li><code class="code-tag">ACCESS_COARSE_LOCATION</code></li>
           </ul>
-          <p>The App does not request microphone, camera, contacts, external storage, phone, SMS, or GPS location permissions.</p>
+          <p>The compass direction displayed by the App is calculated using your device's local magnetic and motion sensors and does not require your precise GPS location. Approximate location (country/region inferred from IP address) may be processed by our analytics providers during standard network connections.</p>
         </article>
 
         <!-- Section 6 -->
         <article class="policy-card" id="section-6">
           <span class="section-num">Section 06</span>
-          <h2>6. Local Preferences</h2>
-          <p>The App stores certain application preferences locally on your device, such as:</p>
+          <h2>6. Permissions</h2>
+          <p>The App requests only the permissions strictly required for core functionality, usage analytics, and crash reporting:</p>
           <ul>
-            <li>Sound effects preference</li>
-            <li>Haptic feedback preference</li>
-            <li>Selected Vastu category or mode</li>
-            <li>Other basic application settings</li>
+            <li><strong>Vibration (<code class="code-tag">android.permission.VIBRATE</code>):</strong> Used to provide subtle haptic feedback when the device aligns with key Vastu directions or during UI interactions. Vibration occurs locally on your device and collects no data.</li>
+            <li><strong>Network Access (<code class="code-tag">android.permission.INTERNET</code> &amp; <code class="code-tag">ACCESS_NETWORK_STATE</code>):</strong> Used to transmit anonymous usage events and crash diagnostics to Google Analytics for Firebase, Firebase Crashlytics, and Amplitude Analytics.</li>
           </ul>
-          <p>These settings remain stored locally on your device. Local preferences can be removed at any time by clearing the App's storage/data in your Android device settings or by uninstalling the App.</p>
+          <p>The App does not request microphone, camera, contacts, photos, external storage, phone, SMS, or precise GPS location permissions.</p>
         </article>
 
         <!-- Section 7 -->
         <article class="policy-card" id="section-7">
           <span class="section-num">Section 07</span>
-          <h2>7. Audio</h2>
-          <p>Vastu Compass may use locally stored audio assets or Android audio APIs to play optional chimes and sound effects.</p>
-          <p>The App does not access or record your microphone, and no audio data is ever collected or transmitted.</p>
+          <h2>7. Local Preferences</h2>
+          <p>The App stores certain application preferences locally on your device, such as:</p>
+          <ul>
+            <li>Sound effects preference</li>
+            <li>Haptic feedback preference</li>
+            <li>Selected Vastu category or mode</li>
+            <li>Onboarding status and basic application settings</li>
+          </ul>
+          <p>These settings remain stored locally on your device. Local preferences can be removed at any time by clearing the App's storage/data in your Android device settings or by uninstalling the App.</p>
         </article>
 
         <!-- Section 8 -->
         <article class="policy-card" id="section-8">
           <span class="section-num">Section 08</span>
-          <h2>8. Analytics & Third-Party Services</h2>
-          <p>To measure app usage and improve user experience, Vastu Compass integrates <strong>Google Analytics (Google Analytics for Firebase)</strong>, provided by Google LLC.</p>
-          <p>Google Analytics collects pseudonymous event data and device metrics as described in Section 1. Google processes this data in accordance with its own privacy terms. You can learn more about how Google handles data at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
-          <p><strong>Advertising & Other SDKs:</strong> Vastu Compass does <strong>not</strong> display advertisements and does <strong>not</strong> include:</p>
-          <ul>
-            <li>Advertising networks (e.g., AdMob, Unity Ads, Meta Audience Network)</li>
-            <li>Social media login or tracking SDKs</li>
-            <li>Data brokers or commercial marketing trackers</li>
-          </ul>
-          <p>We have disabled advertising personalization features within our Google Analytics configuration.</p>
+          <h2>8. Audio</h2>
+          <p>Vastu Compass may use locally stored audio assets or Android audio APIs to play optional chimes and sound effects.</p>
+          <p>The App does not access or record your microphone, and no microphone audio is ever collected or transmitted.</p>
         </article>
 
         <!-- Section 9 -->
         <article class="policy-card" id="section-9">
           <span class="section-num">Section 09</span>
           <h2>9. Data Sharing and Sale</h2>
-          <p>We do not sell, rent, trade, or monetize user information. Pseudonymous analytics data is processed solely by Google LLC as our analytics service provider for the purpose of evaluating app performance and usage trends.</p>
+          <p>We do not display third-party ads, and we do not sell or rent user data. Anonymous usage events and crash diagnostics are processed solely by our authorized analytics and diagnostics service providers (Google LLC and Amplitude, Inc.) as described in Section 2.</p>
         </article>
 
         <!-- Section 10 -->
         <article class="policy-card" id="section-10">
           <span class="section-num">Section 10</span>
           <h2>10. Data Retention</h2>
-          <p>We do not maintain our own external servers or databases storing user records.</p>
+          <p>We do not maintain our own external servers storing personal user profiles.</p>
           <ul>
-            <li><strong>Real-time Sensor Readings:</strong> Processed temporarily in device memory and immediately discarded; never stored as a historical record.</li>
+            <li><strong>Real-time Sensor Readings:</strong> Processed locally in device memory and immediately discarded; never transmitted or stored as a historical record.</li>
             <li><strong>Local Preferences:</strong> Retained on your device until you change them, clear App data, or uninstall the App.</li>
-            <li><strong>Google Analytics Data:</strong> Retained within Google Analytics according to standard Google data retention policies (typically 2 to 14 months for event-level data) in aggregated, non-personally identifiable form.</li>
+            <li><strong>Analytics &amp; Crash Data:</strong> Retained within Google Analytics for Firebase, Firebase Crashlytics, and Amplitude Analytics according to their respective data retention policies in anonymous/pseudonymous form.</li>
           </ul>
         </article>
 
@@ -938,8 +918,8 @@
         <article class="policy-card" id="section-11">
           <span class="section-num">Section 11</span>
           <h2>11. Children's Privacy</h2>
-          <p>Vastu Compass does not knowingly collect personally identifiable information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
-          <p>Because the App does not collect personal profiles, accounts, or contact details, and analytics data is strictly limited to pseudonymous app interaction metrics, children are not required to submit personal information to use the App. If you believe a child has somehow provided personal information to us, please contact us so we can promptly address it.</p>
+          <p>Vastu Compass does not require account registration and does not knowingly collect personally identifiable information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
+          <p>If you believe a child has somehow provided personally identifiable information to us, please contact us at <a href="mailto:alpsmee@gmail.com">alpsmee@gmail.com</a> so we can promptly address it.</p>
         </article>
 
         <!-- Section 12 -->
@@ -948,7 +928,7 @@
           <h2>12. Security</h2>
           <p>We take reasonable measures to protect information handled by the App:</p>
           <ul>
-            <li>All analytics transmissions between the App and Google Analytics servers are encrypted in transit using industry-standard HTTPS/TLS protocols.</li>
+            <li>All analytics and crash diagnostic transmissions between the App and our service providers (Google and Amplitude) are encrypted in transit using industry-standard HTTPS/TLS protocols.</li>
             <li>Local preferences remain sandboxed within your device's private application storage, protected by the Android operating system's built-in security model.</li>
           </ul>
         </article>
@@ -965,7 +945,7 @@
         <article class="policy-card" id="section-14">
           <span class="section-num">Section 14</span>
           <h2>14. Contact Us</h2>
-          <p>If you have questions, concerns, or requests regarding this Privacy Policy or Vastu Compass, you can contact us at:</p>
+          <p>If you have questions about this Privacy Policy, contact us at: <a href="mailto:alpsmee@gmail.com">alpsmee@gmail.com</a></p>
           
           <div class="contact-box">
             <div class="contact-row">
